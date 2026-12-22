@@ -1,0 +1,28 @@
+# Market data (e.g. IBKR exports) must never be published.
+# Only the synthetic files in sample_data/ are tracked.
+*.csv
+*.xlsx
+!/sample_data/portfolio.csv
+!/sample_data/benchmark.csv
+/data/*
+!/data/.gitkeep
+
+# Generated reports embed the full price history
+*.html
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

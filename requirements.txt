@@ -1,0 +1,5 @@
+numpy>=2.0
+pandas>=2.2
+plotly>=6.0
+statsmodels>=0.14.2
+fredapi>=0.5.2
